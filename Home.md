@@ -5,7 +5,7 @@ Welcome to my Technical Writer's Guide! :wave: .
 Here, You will find helpful articles I've written to help you in your journey as a technical writer.
 
 ### Who is this for?
-Anyone and everyone. As long as it pick your interest :+1: .
+Anyone and everyone. As long as it piques your interest :+1: .
 
 ## Articles
 1. [Getting Started In Technical Writing](https://github.com/wonexo/Technical-Writer-Guide/wiki/Getting-Started-In-Technical-Writing)
