@@ -1,4 +1,4 @@
-#Introduction
+# Introduction
 
 I'll be sharing a few things I learned so far, writing for an open-source community ([Fastify](http://fastify.io/)). Having a style guide is a practical way of having a clear and consistent form of writing that can improve over time.
 
