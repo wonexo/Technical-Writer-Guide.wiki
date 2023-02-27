@@ -69,6 +69,7 @@ Here are also some pointers that can help:
 * [Write the docs](https://www.writethedocs.org/guide/writing/style-guides/)
 * [Apple style guide](https://help.apple.com/applestyleguide/#/)
 * [Microsoft writing style guide](https://docs.microsoft.com/en-gb/style-guide/welcome/)
+* [Gnome Developer Documentation Style Guidelines](https://developer.gnome.org/documentation/guidelines/devel-docs.html#writing-api-references)
 
 You can :star: this if you find it helpful. It'll help push this article forward to those who might need this.
 
